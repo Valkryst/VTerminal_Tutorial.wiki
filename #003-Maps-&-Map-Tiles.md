@@ -57,7 +57,7 @@ Now that we have our definitions of the MapTile and Sprite classes, we can now d
 ## Sprite
 
 ```java
-package com.valkryst.VTerminal_Test;
+package com.valkryst.VTerminal_Tutorial;
 
 import com.valkryst.VTerminal.misc.ColorFunctions;
 import lombok.Getter;
@@ -100,12 +100,24 @@ public enum Sprite {
      */
     Sprite(final char character, final Color backgroundColor, final Color foregroundColor) {
         this.character = character;
-        this.backgroundColor = backgroundColor;
-        this.foregroundColor = foregroundColor;
-        darkBackgroundColor = ColorFunctions.shade(backgroundColor, 0.5);
-        darkForegroundColor = ColorFunctions.shade(foregroundColor, 0.5);
+        
+        if (backgroundColor == null) {
+            this.backgroundColor = Color.MAGENTA;
+        } else {
+            this.backgroundColor = backgroundColor;
+        }
+        
+        if (foregroundColor == null) {
+            this.foregroundColor = Color.MAGENTA;
+        } else {
+            this.foregroundColor = foregroundColor;
+        }
+        
+        darkBackgroundColor = ColorFunctions.shade(this.backgroundColor, 0.5);
+        darkForegroundColor = ColorFunctions.shade(this.foregroundColor, 0.5);
     }
 }
+
 ```
 
 The *[ColorFunctions.shade()](https://github.com/Valkryst/VTerminal/blob/master/src/com/valkryst/VTerminal/misc/ColorFunctions.java#L29)* function takes a color and shades it by some percentage. In this case, we're shading the input color by *0.5* (50%). 
