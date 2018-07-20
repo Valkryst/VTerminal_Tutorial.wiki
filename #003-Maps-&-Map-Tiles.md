@@ -125,6 +125,8 @@ The *[ColorFunctions.shade()](https://github.com/Valkryst/VTerminal/blob/master/
 * If we ran *ColorFunctions.shade(Color.WHITE, 0.5)*, then the output color would be grey (127r, 127g, 127b).
 * If we ran *ColorFunctions.shade(Color.WHITE, 1.0)*, then the output color would be black (0r, 0g, 0b).
 
+Also note that the Player and Enemy sprites are declared using *new Color(red, green, blue, alpha)* and that their background color is entirely transparent. This isn't important at the moment, but it will allow us to display the Player and Enemy sprites on top of other sprites later on.
+
 ## MapTile
 
 ```java
