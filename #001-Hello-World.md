@@ -74,6 +74,10 @@ screen.draw();
 
 The *[draw()](https://github.com/Valkryst/VTerminal/blob/master/src/com/valkryst/VTerminal/Screen.java#L290)* function tells the Screen to redraw itself, so the changes to the Tiles become visible.
 
+# Result
+
+![](https://i.imgur.com/lWci2aU.png)
+
 # Useful Resources
 
 * [Code for this tutorial section.](https://github.com/Valkryst/VTerminal_Tutorial/tree/00_Hello_World)
