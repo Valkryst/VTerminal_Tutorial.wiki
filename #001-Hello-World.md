@@ -1,7 +1,7 @@
 As with most programming tutorials, we'll begin with a simple "Hello World!" example.
 
 ```java
-package com.valkryst.VTerminal_Test;
+package com.valkryst.VTerminal_Tutorial;
 
 import com.valkryst.VTerminal.Screen;
 
