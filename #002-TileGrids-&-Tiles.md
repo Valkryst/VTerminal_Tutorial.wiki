@@ -55,7 +55,7 @@ public class Driver {
 final Tile[] helloTiles = screen.getTiles().getRowSubset(0, 0, 12);
 ```
 
-This retrieves the TileGrid of the Screen, using the *[getTiles()](https://github.com/Valkryst/VTerminal/blob/master/src/com/valkryst/VTerminal/Screen.java#L33)* function, then retrieves the first 11 Tiles of the row beginning at position (0x, 0y).
+This retrieves the TileGrid of the Screen, using the *[getTiles()](https://github.com/Valkryst/VTerminal/blob/master/src/com/valkryst/VTerminal/Screen.java#L33)* function, then retrieves the first 12 Tiles of the row beginning at position (0x, 0y).
 
 ### Altering the Tiles
 
