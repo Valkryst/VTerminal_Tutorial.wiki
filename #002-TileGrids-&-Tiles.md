@@ -73,3 +73,12 @@ After retrieving the tiles, we iterate over them using a for-each loop. In this 
 Each Tile can display a single character with a unique background and foreground color, underlined state, underline thickness, visible/hidden state, horizontal/vertical flip state, and shaders.
 
 Unlike the TileGrid class, the Tile class is fairly straightforward, so I direct you to look at the JavaDoc documentation for the [Tile](https://valkryst.github.io/VTerminal/com/valkryst/VTerminal/Tile.html) class in order to learn the functions that allow you to manually edit each Tile to your liking.
+
+# Useful Resources
+
+* [Code for this tutorial section.]
+* VTerminal Wiki
+    * [Altering Characters Manually](https://github.com/Valkryst/VTerminal/wiki/%2301.5-Altering-Characters-Manually)
+    * [Fonts](https://github.com/Valkryst/VTerminal/wiki/%2307-Fonts)
+    * [Graphical Tiles](https://github.com/Valkryst/VTerminal/wiki/%2307.1-Graphical-Tiles)
+    * [Font Data File Format](https://github.com/Valkryst/VTerminal/wiki/%2307.2-Font-Data-File-Format)
