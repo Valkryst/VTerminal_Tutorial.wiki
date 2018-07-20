@@ -6,28 +6,44 @@ If you have any comments, questions, or suggestions, then feel free to join the 
 
 ## Lombok
 
-While writing the code, I will be using the [Lombok library](https://projectlombok.org/) as a Maven dependency.
-
-This library allows me to quickly write getters and setters for my class' variables.
+While writing the code, I will be using the [Lombok library](https://projectlombok.org/) as a Maven dependency. This library allows me to quickly write getters and setters for my class' variables by using the @Data, @Getter, and @Setter annotations.
 
 The following code examples are equivalent.
 
 ```java
+@Data
 public class Example {
-    @Getter @Setter private int val;
+    private int valA;
+    private int valB;
 }
 ```
 
 ```java
 public class Example {
-    private int val;
+    @Getter @Setter private int valA;
+    @Getter @Setter private int valB
+}
+```
 
-    public void setVal(int newVal) {
-        this.val = val;
+```java
+public class Example {
+    private int valA;
+    private int valB;
+
+    public void setValA(int newValA) {
+        this.valA = valA;
     }
 
-    public int getVal() {
-        return val;
+    public int getValA() {
+        return valA;
+    }
+
+    public void setValB(int newValB) {
+        this.valB = valB;
+    }
+
+    public int getValB() {
+        return valB;
     }
 }
 ```
