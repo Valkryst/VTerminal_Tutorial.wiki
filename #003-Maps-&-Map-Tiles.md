@@ -50,6 +50,7 @@ Now that we have our definitions of the MapTile and Sprite classes, we can now d
 * Function to load the Map from a JSON file.
     * This is a bit more difficult and will be covered in a later tutorial.
 * Functions to get the width/height of the Map.
+* Functions to get the width/height of the Layer (We'll call this the View).
 
 # Code
 
