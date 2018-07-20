@@ -96,6 +96,9 @@ public class Driver {
 }
 ```
 
+# Result
+![](https://i.imgur.com/ta6hlhb.png)
+
 # Useful Resources
 
 * [Code for this tutorial section.](https://github.com/Valkryst/VTerminal_Tutorial/tree/04_Rooms)
