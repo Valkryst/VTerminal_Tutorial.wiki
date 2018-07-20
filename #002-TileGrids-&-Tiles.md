@@ -9,7 +9,7 @@ Another extremely important feature of the TileGrid is that is can contain TileG
 As you have seen in the previous tutorial, you may use the Tile-related functions to retrieve Tiles and display "Hello World!". We can now modify the previous example to change the background and foreground colors of the tiles that say "Hello World!".
 
 ```java
-package com.valkryst.VTerminal_Test;
+package com.valkryst.VTerminal_Tutorial;
 
 import com.valkryst.VTerminal.Screen;
 import com.valkryst.VTerminal.Tile;
