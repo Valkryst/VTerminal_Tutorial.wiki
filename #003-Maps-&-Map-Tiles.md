@@ -2,7 +2,7 @@ Now that you've seen how to create a [Screen](https://github.com/Valkryst/VTermi
 
 For tutorial sections, such as this, which do not cover the usage of VTerminal, there will be no Code Explanation section(s). It's assumed that you understand Java and can read the code used.
 
-# Map
+# Definitions
 
 In our game we want to display one, or more, maps. Each map is a grid of tiles that represents either part of the environment or an entity. The map can be of an arbitrary width and height, but we don't want to allow the map to expand or contract in size as that would be a little more complex than this tutorial needs to be.
 
