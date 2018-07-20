@@ -76,7 +76,7 @@ Unlike the TileGrid class, the Tile class is fairly straightforward, so I direct
 
 # Useful Resources
 
-* [Code for this tutorial section.]
+* [Code for this tutorial section.](https://github.com/Valkryst/VTerminal_Tutorial/tree/02_TileGrids_%26_Tiles)
 * VTerminal Wiki
     * [Altering Characters Manually](https://github.com/Valkryst/VTerminal/wiki/%2301.5-Altering-Characters-Manually)
     * [Fonts](https://github.com/Valkryst/VTerminal/wiki/%2307-Fonts)
