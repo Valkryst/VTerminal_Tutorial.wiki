@@ -251,7 +251,7 @@ public class Map extends Layer {
 
 You may have noticed that the Map class extends VTerminal's Layer class. The Layer class is a wrapper, around the TileGrid class, which allows us to add the Map to our Screen without any extra hassle. 
 
-For now, the Layer and the Map will be of equal size. This means that the entirty of the Map can be displayed on the Screen at once, there are no off-screen MapTiles and we do not need to complicate the code by allowing the player's view of the Map to move with the player.
+For now, the Layer and the Map will be of equal size. This means that the entirety of the Map can be displayed on the Screen at once, there are no off-screen MapTiles and we do not need to complicate the code by allowing the player's view of the Map to move with the player.
 
 To make things simple, let's say that our Maps will always be a maximum of 80x40 characters. 
 
