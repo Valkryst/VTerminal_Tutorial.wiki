@@ -47,6 +47,8 @@ The definition of a Sprite is as follows:
 Now that we have our definitions of the MapTile and Sprite classes, we can now define the Map class as follows:
 
 * 2D Array of MapTiles
+* A function to update the Layer that displays the Map.
+    * When we alter the Map's array of MapTiles, these changes are not automaticlly shown on the Map's Layer. We have to copy the changes from each MapTile to each VTerminal Tile on the Layer.
 * Functions to get the width/height of the Map.
 * Functions to get the width/height of the Layer (We'll call this the View).
 
@@ -205,6 +207,29 @@ public class Map extends Layer {
                 mapTiles[y][x] = new MapTile();
             }
         }
+
+        this.updateLayerTiles();
+    }
+
+    /** Updates the Map's Layer, so that any changes made to the Map's tiles are displayed on the Layer. */
+    public void updateLayerTiles() {
+        for (int y = 0 ; y < getViewHeight() ; y++) {
+            for (int x = 0 ; x < getViewWidth() ; x++) {
+                final MapTile mapTile = mapTiles[y][x];
+                final Sprite mapTileSprite = mapTile.getSprite();
+
+                final Tile layerTile = super.tiles.getTileAt(x, y);
+                layerTile.setCharacter(mapTileSprite.getCharacter());
+
+                if (mapTile.isVisible()) {
+                    layerTile.setBackgroundColor(mapTileSprite.getBackgroundColor());
+                    layerTile.setForegroundColor(mapTileSprite.getForegroundColor());
+                } else {
+                    layerTile.setBackgroundColor(mapTileSprite.getDarkBackgroundColor());
+                    layerTile.setForegroundColor(mapTileSprite.getDarkForegroundColor());
+                }
+            }
+        }
     }
 
     /**
@@ -279,7 +304,7 @@ public class Driver {
 }
 ```
 
-Notice how there's a grey border on the bottom and right-hand sides of the Screen and how we now have our Map displaying as a large 80x40 black rectangle. The grey borders are to show you that the Map is actually a component being displayed ontop of the Screen. To remove the borders, simply change *new Screen(81, 41)* to *new Screen(80, 40)*.
+Notice how there's a grey border on the bottom and right-hand sides of the Screen and how we now have our Map displaying as a large 80x40 grey rectangle where every tile displays the '#' character. The grey borders are to show you that the Map is actually a component being displayed ontop of the Screen. To remove the borders, simply change *new Screen(81, 41)* to *new Screen(80, 40)*.
 
 ```java
 package com.valkryst.VTerminal_Tutorial;
