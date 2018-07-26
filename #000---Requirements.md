@@ -6,7 +6,7 @@ If you have any comments, questions, or suggestions, then feel free to join the 
 
 ## Lombok
 
-While writing the code, I will be using the [Lombok library](https://projectlombok.org/) as a Maven dependency. This library allows me to quickly write getters and setters for my class' variables by using the @Data, @Getter, and @Setter annotations.
+While writing the code, I will be using the [Lombok library](https://projectlombok.org/) as a Maven dependency. This library allows me to quickly write getters and setters for my class' variables by using the @Data, @Getter, @Setter, and @NonNull annotations.
 
 The following code examples are equivalent.
 
@@ -44,6 +44,44 @@ public class Example {
 
     public int getValB() {
         return valB;
+    }
+}
+```
+
+The following code examples are also equivalent:
+
+```java
+public class Example {
+    private Integer val;
+
+    public Example(final @NonNull Integer val) {
+        this.val = val;
+    }
+}
+```
+
+```java
+public class Example {
+    private Integer val;
+
+    public Example(final @NonNull Integer val) {
+        Objects.requireNonNull(val);
+
+        this.val = val;
+    }
+}
+```
+
+```java
+public class Example {
+    private Integer val;
+
+    public Example(final @NonNull Integer val) {
+        if (val == null) {
+            throw new NullPointerException("The parameter 'val' cannot be null.");
+        }
+
+        this.val = val;
     }
 }
 ```
