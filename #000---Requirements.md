@@ -64,7 +64,7 @@ public class Example {
 public class Example {
     private Integer val;
 
-    public Example(final @NonNull Integer val) {
+    public Example(final Integer val) {
         Objects.requireNonNull(val);
 
         this.val = val;
@@ -76,7 +76,7 @@ public class Example {
 public class Example {
     private Integer val;
 
-    public Example(final @NonNull Integer val) {
+    public Example(final Integer val) {
         if (val == null) {
             throw new NullPointerException("The parameter 'val' cannot be null.");
         }
