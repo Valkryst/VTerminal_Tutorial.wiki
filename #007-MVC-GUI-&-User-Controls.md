@@ -522,6 +522,10 @@ public class Driver {
 
 ![](https://i.imgur.com/ZsyQvUK.png)
 
+# Game
+
+![](https://i.imgur.com/jaiocVu.png)
+
 ## Main Menu & Player Movement
 
 Click the following image to be redirected to a video showing all of the new features.
