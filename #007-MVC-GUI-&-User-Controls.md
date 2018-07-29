@@ -52,16 +52,27 @@ We can define all of our new classes as follows:
 * View
     * The View class contains only a constructor. Like the [MapTile](https://github.com/Valkryst/VTerminal_Tutorial/blob/06_Actions/src/com/valkryst/VTerminal_Tutorial/MapTile.java) and [Entity](https://github.com/Valkryst/VTerminal_Tutorial/blob/06_Actions/src/com/valkryst/VTerminal_Tutorial/entity/Entity.java) classes, it also extends the [Layer](https://github.com/Valkryst/VTerminal/blob/master/src/com/valkryst/VTerminal/component/Layer.java) class.
 * Controller
-    * The View object.
-    * The Model object.
+    * The View.
+    * The Model.
     * A function to add the view to a screen.
     * A function to remove the view from a screen.
 * MainMenuModel
+    * This class is empty because our main menu doesn't require any data for now.
 * MainMenuView
+    * A *New* button.
+    * An *Exit* button.
+    * A function to initialize the components.
 * MainMenuController
+    * The MainMenuView.
+    * The MainMenuModel.
+    * A function to initialize the listeners (on run functions) of the *New* and *Exit* buttons.
 * GameModel
+    * A [Map](https://github.com/Valkryst/VTerminal_Tutorial/blob/06_Actions/src/com/valkryst/VTerminal_Tutorial/Map.java).
+    * A [Player](https://github.com/Valkryst/VTerminal_Tutorial/blob/06_Actions/src/com/valkryst/VTerminal_Tutorial/entity/Player.java) entity.
 * GameView
+    * This class is empty, except for the required constructor. We don't have a GUI to create or add yet.
 * GameController
+    * A function to initialize the listener required to capture the user's key presses.
 
 We will also need to update the [Driver](https://github.com/Valkryst/VTerminal_Tutorial/blob/06_Actions/src/com/valkryst/VTerminal_Tutorial/Driver.java) in order to move all of our test code into the new GameModel class and to make use of the new MVC GUI classes.
 
