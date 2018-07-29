@@ -2,15 +2,15 @@ As a quick break from the somewhat longer tutorial sections, we're going to crea
 
 We're going to make use of the detailed image printing algorithm of the ImagePrinter class. There is an example showing how to use over at the [VTerminal wiki](https://github.com/Valkryst/VTerminal/wiki/%2306.1-Drawing-a-Detailed-Image).
 
-In short, our logo is broken down into squares of 2x2 pixels. Each of these squares can use *only two* colors, because of how the detailed printing algorithm works. Normally, each pixel would be mapped to a single tile, so we would be limited to say 40x16 pixels for our logo. Thanks to the detailed algorithm, we can create a logo of up to 80x32 pixels.
+In short, our logo is broken down into squares of 2x2 pixels. Each of these squares can use *only two* colors because of how the detailed printing algorithm works. Each pixel is normally mapped to a single tile, so we would be limited to say 40x16 pixels for our logo. Thanks to the detailed algorithm, we can create a logo of up to 80x32 pixels.
 
 You might be wondering where the 40x16 value is coming from. This is the amount of space above the *New* button on the main menu. We divide the width in half, from 80x16 to 40x16, because the normal printing algorithm doubles the image width before printing in order to keep the proper aspect ratio.
 
-When you finish creating your logo, you'll need to create a *res* folder for your project and place the logo within it. In IntelliJ, you'll want to right-click on the folder and mark it as your root resources folder.
+When you finish creating your logo, you'll need to create a *res* folder for your project and place the logo within it. In IntelliJ, you'll want to right-click on the folder and mark it as your root resources folder to ensure that the files are available to the compiled code.
 
 # Logo
 
-I highly suggest that you keep your logo as simple as possible. The more colors and details that you add, the tougher it will be to ensure that each 2x2 square contains *only two* colors. The following logo took me roughly ~10 minutes to create an over an hour to check every 2x2 square and make the necessary alterations.
+I highly suggest that you keep your logo as simple as possible. The more colors and details that you add, the tougher it will be to ensure that each 2x2 square contains *only two* colors. The following logo took me roughly ~10 minutes to create an over an hour to check every 2x2 square and make the necessary alterations. It's not perfect, but it looks good enough for now.
 
 You can make fairly detailed logos, but it does take time.
 
@@ -22,7 +22,7 @@ Above is the original image, which we'll use in our game. Below is an upscaled v
 
 # Code Cleanup
 
-Due to a bug, discovered while writing this tutorial section, you will need to update the *pom.xml* file to use the lastest version of VTerminal. If you are reading this section after *2018/July/30*, then your pom file should already be using the latest version.
+Due to a bug, discovered while writing this tutorial section, you will need to update the *pom.xml* file to use the latest version of VTerminal. If you are reading this section after *2018/July/30*, then your pom file should already be using the latest version.
 
 ```xml
 <dependency>
