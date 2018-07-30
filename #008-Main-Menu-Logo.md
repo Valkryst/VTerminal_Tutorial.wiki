@@ -10,7 +10,7 @@ When you finish creating your logo, you'll need to create a *res* folder for you
 
 # Logo
 
-I highly suggest that you keep your logo as simple as possible. The more colors and details that you add, the tougher it will be to ensure that each 2x2 square contains *only two* colors. The following logo took me roughly ~10 minutes to create an over an hour to check every 2x2 square and make the necessary alterations. It's not perfect, but it looks good enough for now.
+I highly suggest that you keep your logo as simple as possible. The more colors and details that you add, the tougher it will be to ensure that each 2x2 square contains *only two* colors. The following logo took me roughly ~10 minutes to create and over an hour to check every 2x2 square and make the necessary alterations. It's not perfect, but it looks good enough for now.
 
 You can make fairly detailed logos, but it does take time.
 
