@@ -6,19 +6,20 @@ The algorithm used to calculate the points within the LOS is as follows:
 
 1. Use the position of an Entity as the center of an [ellipse](https://en.wikipedia.org/wiki/Ellipse).
 
-2. Use the [getEllipse](https://github.com/Valkryst/VTerminal/blob/master/src/com/valkryst/VTerminal/misc/ShapeAlgorithms.java#L25) function, of VTerminal's ShapeAlgorithm class, to calculate the circumference points of our ellipse.
+2. Use the [getEllipse()](https://github.com/Valkryst/VTerminal/blob/master/src/com/valkryst/VTerminal/misc/ShapeAlgorithms.java#L25) function, of VTerminal's ShapeAlgorithm class, to calculate the circumference points of our ellipse.
 
 3. For each point around the circumference of the ellipse, use the [getLine()](https://github.com/Valkryst/VTerminal/blob/master/src/com/valkryst/VTerminal/misc/ShapeAlgorithms.java#L121) function to calculate a line from the circumference point to the center point and save the line of points.
 
 4. After each circumference point has been processed and each line created, then we know every position of every point within the LOS.
 
-When we want to determine what an entity can actually see, we first have to iterate over each of the lines. For each line, we begin with the center point of the LOS and gradually move outwards along the line's points. Every point that represents a non-solid MapTile is set to visible and visited, so the player can view tiles within it's current LOS and see darkened areas of where it has previously been. As soon as we hit a solid tile, we set it to visible and visited, but then we stop processing any more points because the player cannot see through solid objects.
+When we want to determine what an entity can actually see, we first have to iterate over each of the lines. For each line, we begin with the center point of the LOS and gradually move outwards along the line's points. Every point that represents a non-solid MapTile is set to visible and visited, so the player can view tiles within it's current LOS and see darkened areas of where it has previously been. As soon as we hit a solid tile, we set it to visible and visited, but then we stop processing any more points on the current line because the player cannot see through solid objects.
 
 We'll wrap all of this functionality into a LineOfSight class which is defined as follows:
 
 * A list of the lines of points within the LOS.
 * A function to move the LOS.
     * Rather than wasting CPU cycles to recompute the LOS, we just move all of the LOS points whenever an Entity moves. This is why you'll see alterations in the MoveAction class.
+    * This functionality is also why we're keeping track of the individual lines, rather than just keeping track of the points within the LOS. We need to be able to re-follow the lines in order to correctly determine which tiles are/aren't visible.
     * E.g. The player's position changes by (+5x, 0y), so we also change the LOS' position by (+5x, 0y).
 * A function to show the LOS of an Entity on the Map.
 * A function to hide the LOS of an Entity on the Map.
