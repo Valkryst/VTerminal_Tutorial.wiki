@@ -1,22 +1,22 @@
 # Definitions
 
-With the groundwork setup, we can now implement a Line Of Sight algorithm for our entities. There are many [different algorithms](http://www.roguebasin.com/index.php?title=Field_of_Vision) which can be used, but we're going to go with one of the easiest ones we can program. However, there is a tradeoff for using such an easy solution, the algorithm isn't perfect and you will see errors in the LOS.
+With the groundwork setup, we can now implement a Line Of Sight algorithm for our entities. There are many [different algorithms](http://www.roguebasin.com/index.php?title=Field_of_Vision) which can be used, but we're going to go with one of the easiest ones to program. However, there is a tradeoff for using such an easy solution, the algorithm isn't perfect and you will see errors in the LOS.
 
-The algorithm used to calculate the points within the LOS as well as the "rays" from the player to the edge of the LOS is as follows:
+The algorithm used to calculate the points within the LOS is as follows:
 
 1. Use the position of an Entity as the center of an [ellipse](https://en.wikipedia.org/wiki/Ellipse).
 
-2. Use the [getEllipse function, of VTerminal's ShapeAlgorithm class,](https://github.com/Valkryst/VTerminal/blob/master/src/com/valkryst/VTerminal/misc/ShapeAlgorithms.java#L25) to calculate the circumference points of our ellipse.
+2. Use the [getEllipse](https://github.com/Valkryst/VTerminal/blob/master/src/com/valkryst/VTerminal/misc/ShapeAlgorithms.java#L25) function, of VTerminal's ShapeAlgorithm class, to calculate the circumference points of our ellipse.
 
-3. For each point around the circumference of the ellipse, use the [getLine()](https://github.com/Valkryst/VTerminal/blob/master/src/com/valkryst/VTerminal/misc/ShapeAlgorithms.java#L121) function to calculate a line from the circumference point to the center point and save the line of points. These lines are our rays.
+3. For each point around the circumference of the ellipse, use the [getLine()](https://github.com/Valkryst/VTerminal/blob/master/src/com/valkryst/VTerminal/misc/ShapeAlgorithms.java#L121) function to calculate a line from the circumference point to the center point and save the line of points.
 
-4. After each circumference point has been processed and each ray created, then we know every position of every point within the LOS.
+4. After each circumference point has been processed and each line created, then we know every position of every point within the LOS.
 
-When we want to determine what an entity can actually see, we first have to iterate over each of the rays. For each ray, we begin with the center point of the LOS and gradually move outwards along the ray's points. Every point that represents a non-solid MapTile is set to visible and visited, so the player can view tiles within it's current LOS and see darkened areas of where it has previously been. As soon as we hit a solid tile, we set it to visible and visited, but then we stop processing any more points because the player cannot see through solid objects.
+When we want to determine what an entity can actually see, we first have to iterate over each of the lines. For each line, we begin with the center point of the LOS and gradually move outwards along the line's points. Every point that represents a non-solid MapTile is set to visible and visited, so the player can view tiles within it's current LOS and see darkened areas of where it has previously been. As soon as we hit a solid tile, we set it to visible and visited, but then we stop processing any more points because the player cannot see through solid objects.
 
 We'll wrap all of this functionality into a LineOfSight class which is defined as follows:
 
-* A list of the lines of points (rays) within the LOS.
+* A list of the lines of points within the LOS.
 * A function to move the LOS.
     * Rather than wasting CPU cycles to recompute the LOS, we just move all of the LOS points whenever an Entity moves. This is why you'll see alterations in the MoveAction class.
     * E.g. The player's position changes by (+5x, 0y), so we also change the LOS' position by (+5x, 0y).
