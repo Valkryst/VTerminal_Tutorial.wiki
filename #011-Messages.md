@@ -243,8 +243,6 @@ public class GameView extends View {
 }
 ```
 
-Only portions of the code that have been altered or added are shown here. For the full code, [click here](https://github.com/Valkryst/VTerminal_Tutorial/blob/11_Messages/src/com/valkryst/VTerminal_Tutorial/gui/controller/GameController.java).
-
 ## GameController
 
 ```java
@@ -260,6 +258,8 @@ public void displayMessage(final Message message) {
     }
 }
 ```
+
+Only portions of the code that have been altered or added are shown here. For the full code, [click here](https://github.com/Valkryst/VTerminal_Tutorial/blob/11_Messages/src/com/valkryst/VTerminal_Tutorial/gui/controller/GameController.java).
 
 ## Message
 
