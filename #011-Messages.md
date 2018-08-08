@@ -397,8 +397,6 @@ public class Message {
 }
 ```
 
-Only portions of the code that have been altered or added are shown here. For the full code, [click here](https://github.com/Valkryst/VTerminal_Tutorial/blob/11_Messages/src/com/valkryst/VTerminal_Tutorial/gui/view/MainModelView.java).
-
 # Result
 
 ![](https://i.imgur.com/yKwT3iy.png)
