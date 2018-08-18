@@ -2,17 +2,15 @@
 
 ## Pom
 
-The rendering algorithm of VTerminal has been rewritten. Because of this, you will need to update the *pom.xml* file to use the latest version of VTerminal. If you are reading this section after *2018/August/9*, then your pom file should already be using the latest version.
+The rendering algorithm of VTerminal has been rewritten. Because of this, you will need to update the *pom.xml* file to use the latest version of VTerminal. If you are reading this section after *2018/August/18*, then your pom file should already be using the latest version.
 
 ```xml
 <dependency>
     <groupId>com.github.Valkryst</groupId>
     <artifactId>VTerminal</artifactId>
-    <version>b5c595b</version>
+    <version>3.4.5</version>
 </dependency>
 ```
-
-Please note that this is the first experimental build using the new rendering algorithm. There may be render issues under certain circumstances. This pom-file section will be updated to use the latest release when possible.
 
 ## GameController
 
