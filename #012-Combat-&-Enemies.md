@@ -4,17 +4,15 @@ I'm trying a different format for the *Code* portion of this section. In code bl
 
 ## Pom
 
-With the help of Unisyco, from the [Discord channel](https://discord.gg/57dx68W), a long-standing render issue with the 12/14pt fonts was resolved. If you are reading this section after *2018/August/11*, then your pom file should already be using the latest version.
+With the help of Unisyco, from the [Discord channel](https://discord.gg/57dx68W), a long-standing render issue with the 12/14pt fonts was resolved. If you are reading this section after *2018/August/18*, then your pom file should already be using the latest version.
 
 ```xml
 <dependency>
     <groupId>com.github.Valkryst</groupId>
     <artifactId>VTerminal</artifactId>
-    <version>f5aba4f</version>
+    <version>3.4.5</version>
 </dependency>
 ```
-
-Please note that this is an experimental build using the new rendering algorithm. There may be render issues under certain circumstances. This pom-file section will be updated to use the latest release when possible.
 
 ## Entity
 
