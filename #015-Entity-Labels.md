@@ -12,8 +12,6 @@ While writing this section, I found and resolved an issue with the removal of ne
 </dependency>
 ```
 
-You may notice that I have the version set to [*d732381* in the branch](https://github.com/Valkryst/VTerminal_Tutorial/blob/15_Entity_Labels/pom.xml#L35) for this section. This value is equivalent to the *3.4.6* release, but I had to use the commit hash due to a local import issue on my end.
-
 ## AttackAction
 
 At the bottom of the *perform* function, you'll need to change *health.getValue() == health.getMinValue()* to *health.getValue() <= health.getMinValue()*. 
