@@ -6,4 +6,4 @@ When the basic tutorial series is complete, I'll most-likely re-edit all of the 
 
 ---
 
-Section #17 is taking much longer than expected. It may be done by the end of this week, but we'll see.
+Section #17 is taking much longer than expected. Expect it sometime before September 10th if all goes well.
