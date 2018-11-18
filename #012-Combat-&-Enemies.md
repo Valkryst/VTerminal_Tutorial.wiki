@@ -14,6 +14,8 @@ With the help of Unisyco, from the [Discord channel](https://discord.gg/57dx68W)
 </dependency>
 ```
 
+If you're not using Maven, the Jar file can be found [here](https://github.com/Valkryst/VDice/releases).
+
 ## Entity
 
 An error was made when we originally wrote the Entity class, the health value was set to 0. In the constructor of the Entity class, you will need to change the health stat delcaration to the following.
