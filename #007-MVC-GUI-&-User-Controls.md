@@ -485,6 +485,8 @@ In most games, you'll find a game loop which constly runs to update and render t
 
 When creating a custom [EventListener](https://docs.oracle.com/javase/tutorial/uiswing/events/intro.html), you must add it to the screen and add it to the model's list of EventListeners. EventListeners must be added to the screen so that they run, they must also be added to the model's list so that they are correctly added/removed when the view is changed (E.g. When we move from the main menu to the game.).
 
+There has been a report of a race condition, between the `controller.addToScreen(screen);` call from within the MainMenuController's *initializeEventHandlers* function and the first redraw of the *timer* from the constructor of this class. If you run into any graphical issues, try setting the `timer.setInitialDelay(0);` to `timer.setInitialDelay(16);` and increasing as necessary to eliminate your issue.
+
 ## Entity
 
 ```java
