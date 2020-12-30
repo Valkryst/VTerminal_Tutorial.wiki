@@ -138,6 +138,8 @@ The goals of this tutorial section are as follows:
 
 Each of these color palettes will be used, further down, when updating the inventory screen to show the rarity of each item.
 
+**Since the creation of this tutorial, the library has undergone a number of changes. This section is no-longer up-to-date and it will not be updated until the rewrite of VTerminal is completed. You can make copies of [Default.json](https://github.com/Valkryst/VTerminal/blob/master/src/main/resources/Palettes/Default.json) and adjust them in a manner similar to the one described in this section. You can then use the `.setPalette(new Java2DPalette("/Path/to/palette.json"), true);` function to apply your new palettes to individual components. - Valkryst, (30/12/2020)**
+
 ### ItemDescriptionColorPalette
 
 Used, further down, to fix a visual issue in the inventory.
